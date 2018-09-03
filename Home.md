@@ -1,1 +1,1 @@
-Welcome to the Genatron-Twelve wiki! The Device is based on a: cylinderical, two part, composite: plastic, paper, wood, and metal, press fit reactor core.
+Welcome to the Genatron-Twelve wiki! The Device is based on a: cylinderical, two part, composite: plastic, paper, wood, and metal, press fit reactor core. The case is a: Black Bodied, two liter sized, light blue lidded, composite material bodied,container. 
