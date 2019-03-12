@@ -2,5 +2,8 @@ Welcome to the Genatron-Twelve wiki! The Device is based on a: cylinderical, two
 
 The macroscopic performance parameters are: 4.5 Kilowatt, 10 Amp, 450 Volt, 45 ohms.
 
-The Device is housed in a green children's two part lunch box. One part is for the larger part of the enclosure is normally used for sandwiches, and the smaller part is normally used for fruit.
+The Device is housed in a green children's two part lunch box. One part is for the larger part of the enclosure is normally used for sandwiches, and the smaller part is normally used for fruit. 
+
+The completed device gives of a beneficial warm white light.
+
 
